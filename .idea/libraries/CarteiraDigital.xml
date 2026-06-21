@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="CarteiraDigital">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/CarteiraDigital.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

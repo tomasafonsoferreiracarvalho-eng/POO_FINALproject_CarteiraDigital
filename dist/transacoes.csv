@@ -1,0 +1,4 @@
+Origem,Carteira Origem,Destino,Carteira Destino,Valor,Moeda,Válida
+SYSTEM,system_wallet,Bruno,Bruno_wallet_1,100,00000000,DOGE,true
+Bruno,Bruno_wallet_1,ana,ana_wallet_1,1,00000000,DOGE,true
+Bruno,Bruno_wallet_1,Bruno,Bruno_wallet_1,2,00000000,DOGE->BTC,true

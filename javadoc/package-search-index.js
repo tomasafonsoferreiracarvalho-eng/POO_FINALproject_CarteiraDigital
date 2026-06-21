@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"carteiradigital.controller"},{"l":"carteiradigital.helpers"},{"l":"carteiradigital.model.blockchain"},{"l":"carteiradigital.model.crypto"},{"l":"carteiradigital.model.wallet"},{"l":"carteiradigital.view"}];updateSearchResults();
